@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Upgrade - Party Plan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            400: '#FACC15',
+                            500: '#EAB308',
+                            600: '#CA8A04',
+                            glow: '#FFD700',
+                        },
+                        dark: {
+                            900: '#0a0a0a',
+                            800: '#171717',
+                            700: '#262626'
+                        }
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        oswald: ['Oswald', 'sans-serif'],
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            font-family: 'Cairo', sans-serif;
+            overflow-x: hidden;
+        }
+        
+        .hero-gradient {
+            background: radial-gradient(circle at center, #2a2a2a 0%, #000000 100%);
+        }
+
+        .gold-text-gradient {
+            background: linear-gradient(to bottom, #FFD700, #FDB931, #C5A000);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .cinematic-shadow {
+            text-shadow: 0px 4px 10px rgba(234, 179, 8, 0.3);
+        }
+
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 1.25rem; /* center of the icon */
+            height: 100%;
+            width: 2px;
+            background: linear-gradient(to bottom, #EAB308, transparent);
+            z-index: 0;
+        }
+
+        /* Scroll Animation Classes */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- HERO SECTION -->
+    <header class="hero-gradient min-h-screen flex flex-col items-center justify-center relative overflow-hidden px-4 text-center">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]"></div>
+        
+        <!-- Badge -->
+        <div class="animate-float mb-6 bg-yellow-500/10 border border-yellow-500/50 rounded-full px-6 py-2 backdrop-blur-sm">
+            <span class="text-yellow-400 tracking-widest font-oswald text-lg font-bold">COMING SOON</span>
+        </div>
+
+        <!-- Main Titles -->
+        <h1 class="text-7xl md:text-9xl font-oswald font-bold uppercase tracking-tighter mb-2 gold-text-gradient cinematic-shadow reveal active">
+            THE UPGRADE
+        </h1>
+        <h2 class="text-3xl md:text-5xl font-oswald font-bold text-white tracking-wide mb-8 reveal active" style="transition-delay: 200ms;">
+            SEASON 2 STARTS NOW
+        </h2>
+        
+        <p class="text-xl md:text-2xl text-gray-400 max-w-2xl mb-10 reveal active" style="transition-delay: 400ms;">
+            نحن الثلاثة.. النسخة الجديدة.
+            <br>
+            <span class="text-yellow-500 font-bold">New Management Unlocked</span>
+        </p>
+
+        <!-- CTA/Scroll Down -->
+        <div class="absolute bottom-10 animate-bounce">
+            <a href="#vibe" class="text-yellow-500 hover:text-white transition-colors">
+                <i class="fas fa-chevron-down text-3xl"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- THE VIBE SECTION -->
+    <section id="vibe" class="py-20 px-4 bg-dark-900 border-t border-yellow-500/20">
+        <div class="container mx-auto max-w-5xl">
+            <div class="text-center mb-16 reveal">
+                <h3 class="text-4xl font-bold mb-4 font-oswald text-white">THE <span class="text-yellow-500">VIBE</span></h3>
+                <p class="text-gray-400">الفكرة العامة لليوم: احترافي، مبهج، وغير تقليدي</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Visual Theme -->
+                <div class="bg-dark-800 p-8 rounded-2xl border border-gray-800 hover:border-yellow-500/50 transition-all duration-300 reveal">
+                    <div class="text-yellow-500 text-4xl mb-6"><i class="fas fa-film"></i></div>
+                    <h4 class="text-2xl font-bold mb-3 text-white">ستايل الأكشن</h4>
+                    <p class="text-gray-400 leading-relaxed">
+                        صور وتصاميم مستوحاة من بوسترات أفلام الأكشن أو Avengers.
+                        شعارنا: <span class="text-yellow-400 font-bold">"Level Up"</span>
+                    </p>
+                </div>
+
+                <!-- Color Palette -->
+                <div class="bg-dark-800 p-8 rounded-2xl border border-gray-800 hover:border-yellow-500/50 transition-all duration-300 reveal" style="transition-delay: 100ms;">
+                    <div class="text-yellow-500 text-4xl mb-6"><i class="fas fa-palette"></i></div>
+                    <h4 class="text-2xl font-bold mb-3 text-white">الأسود والذهبي</h4>
+                    <p class="text-gray-400 leading-relaxed">
+                        لون مميز وطاغي على اليوم (بلالين، مناديل، وحتى لبسنا إحنا الثلاثة).
+                        فخامة مع لمسة احتفالية.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE SECTION -->
+    <section id="timeline" class="py-20 px-4 bg-black relative">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-16 reveal">
+                <h3 class="text-4xl font-bold mb-4 font-oswald text-white">MISSION <span class="text-yellow-500">TIMELINE</span></h3>
+                <p class="text-gray-400">خطة محكمة ليوم لا يُنسى دون تعطيل العمل</p>
+            </div>
+
+            <div class="relative timeline-line space-y-12 pr-4 md:pr-0">
+                
+                <!-- Morning -->
+                <div class="relative flex flex-col md:flex-row gap-6 items-start md:items-center reveal">
+                    <div class="hidden md:flex w-32 justify-end text-xl font-bold text-yellow-500 font-oswald">09:00 AM</div>
+                    <div class="absolute right-0 md:relative md:right-auto z-10 bg-black border-2 border-yellow-500 rounded-full p-3 text-yellow-500">
+                        <i class="fas fa-coffee text-xl w-6 h-6 flex items-center justify-center"></i>
+                    </div>
+                    <div class="mr-12 md:mr-6 bg-dark-800 p-6 rounded-xl border border-gray-800 flex-1 w-full">
+                        <span class="md:hidden text-sm font-bold text-yellow-500 font-oswald block mb-2">09:00 AM - 10:00 AM</span>
+                        <h4 class="text-2xl font-bold text-white mb-2">صباحية مباركة</h4>
+                        <p class="text-gray-400 mb-3">بدل ما الناس تجيلنا، إحنا اللي هنروح.</p>
+                        <ul class="text-sm text-gray-500 list-disc list-inside">
+                            <li>توزيع دونتس/شوكولاتة على المكاتب.</li>
+                            <li>ستيكر مميز: "عشان تحلّي.. وعشان الترقية تعدّي".</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Noon -->
+                <div class="relative flex flex-col md:flex-row gap-6 items-start md:items-center reveal">
+                    <div class="hidden md:flex w-32 justify-end text-xl font-bold text-yellow-500 font-oswald">12:00 PM</div>
+                    <div class="absolute right-0 md:relative md:right-auto z-10 bg-black border-2 border-yellow-500 rounded-full p-3 text-yellow-500">
+                        <i class="fas fa-user-secret text-xl w-6 h-6 flex items-center justify-center"></i>
+                    </div>
+                    <div class="mr-12 md:mr-6 bg-dark-800 p-6 rounded-xl border border-gray-800 flex-1 w-full">
+                         <span class="md:hidden text-sm font-bold text-yellow-500 font-oswald block mb-2">12:00 PM - 02:00 PM</span>
+                        <h4 class="text-2xl font-bold text-white mb-2">اللعبة الصامتة</h4>
+                        <p class="text-gray-400 mb-3">نشاط تفاعلي خفيف لكسر الروتين.</p>
+                        <div class="bg-dark-900 p-3 rounded border border-gray-700 text-sm text-gray-300">
+                            <i class="fas fa-question-circle text-yellow-500 ml-2"></i>
+                            <strong>خمن مين؟</strong> ورقة في المطبخ فيها 3 حقائق غريبة عننا والناس تخمن.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Event -->
+                <div class="relative flex flex-col md:flex-row gap-6 items-start md:items-center reveal">
+                    <div class="hidden md:flex w-32 justify-end text-xl font-bold text-yellow-500 font-oswald">03:30 PM</div>
+                    <div class="absolute right-0 md:relative md:right-auto z-10 bg-yellow-500 border-2 border-white rounded-full p-4 text-black shadow-[0_0_15px_rgba(234,179,8,0.5)]">
+                        <i class="fas fa-utensils text-2xl w-6 h-6 flex items-center justify-center"></i>
+                    </div>
+                    <div class="mr-12 md:mr-6 bg-gradient-to-r from-dark-800 to-dark-700 p-6 rounded-xl border border-yellow-500/30 flex-1 w-full relative overflow-hidden">
+                        <div class="absolute top-0 left-0 bg-yellow-500 text-black text-xs font-bold px-3 py-1 rounded-br">MAIN EVENT</div>
+                         <span class="md:hidden text-sm font-bold text-yellow-500 font-oswald block mb-2 mt-4">03:30 PM - 04:30 PM</span>
+                        <h4 class="text-2xl font-bold text-white mb-2 mt-2 md:mt-0">البريك الكبير</h4>
+                        <p class="text-gray-400 mb-4">التجمع الرئيسي في الكافيتريا.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="bg-black/30 p-2 rounded flex items-center">
+                                <i class="fas fa-pizza-slice text-yellow-500 ml-2"></i>
+                                <span class="text-sm">Finger Foods & Waffles</span>
+                            </div>
+                            <div class="bg-black/30 p-2 rounded flex items-center">
+                                <i class="fas fa-microphone-alt text-yellow-500 ml-2"></i>
+                                <span class="text-sm">كلمة الشكر & قراءة النصائح</span>
+                            </div>
+                            <div class="bg-black/30 p-2 rounded flex items-center col-span-1 md:col-span-2">
+                                <i class="fas fa-trophy text-yellow-500 ml-2"></i>
+                                <span class="text-sm">مسابقة سريعة وجوائز فورية</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Closing -->
+                <div class="relative flex flex-col md:flex-row gap-6 items-start md:items-center reveal">
+                    <div class="hidden md:flex w-32 justify-end text-xl font-bold text-yellow-500 font-oswald">END</div>
+                    <div class="absolute right-0 md:relative md:right-auto z-10 bg-black border-2 border-yellow-500 rounded-full p-3 text-yellow-500">
+                        <i class="fas fa-envelope-open-text text-xl w-6 h-6 flex items-center justify-center"></i>
+                    </div>
+                    <div class="mr-12 md:mr-6 bg-dark-800 p-6 rounded-xl border border-gray-800 flex-1 w-full">
+                        <h4 class="text-2xl font-bold text-white mb-2">تذكار اليوم</h4>
+                        <p class="text-gray-400">Fun Email جماعي قبل الانصراف.</p>
+                        <p class="text-sm italic text-yellow-500">"الباب دايماً مفتوح"</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECRET SAUCE & ROLES -->
+    <section class="py-20 px-4 bg-dark-900 border-t border-yellow-500/20">
+        <div class="container mx-auto max-w-6xl">
+            
+            <div class="grid md:grid-cols-2 gap-16">
+                <!-- Secret Sauce -->
+                <div class="reveal">
+                    <h3 class="text-3xl font-bold mb-8 font-oswald text-white">THE <span class="text-yellow-500">SECRET SAUCE</span></h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-yellow-500/10 p-3 rounded-lg text-yellow-500 ml-4">
+                                <i class="fas fa-music text-xl"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-bold text-lg text-white">الموسيقى</h5>
+                                <p class="text-gray-400 text-sm">Playlist هادية في الخلفية تسمح بالكلام والمباركات.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-yellow-500/10 p-3 rounded-lg text-yellow-500 ml-4">
+                                <i class="fas fa-shapes text-xl"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-bold text-lg text-white">الديكور</h5>
+                                <p class="text-gray-400 text-sm">بالونات هيليوم بسيطة (Level 1, 2, 3) وزينة باللون الذهبي.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Roles -->
+                <div class="reveal" style="transition-delay: 200ms;">
+                    <h3 class="text-3xl font-bold mb-8 font-oswald text-white">SQUAD <span class="text-yellow-500">ROLES</span></h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <!-- Role 1 -->
+                        <div class="bg-dark-800 p-4 rounded-xl border border-gray-700 text-center hover:bg-dark-700 transition">
+                            <div class="w-12 h-12 bg-gray-700 rounded-full mx-auto mb-3 flex items-center justify-center text-yellow-500">
+                                <i class="fas fa-hamburger"></i>
+                            </div>
+                            <h5 class="font-bold text-white mb-1">مسؤول الأكل</h5>
+                            <p class="text-xs text-gray-500">الاتفاق مع المطعم</p>
+                        </div>
+                        <!-- Role 2 -->
+                        <div class="bg-dark-800 p-4 rounded-xl border border-gray-700 text-center hover:bg-dark-700 transition">
+                            <div class="w-12 h-12 bg-gray-700 rounded-full mx-auto mb-3 flex items-center justify-center text-yellow-500">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                            <h5 class="font-bold text-white mb-1">مسؤول الترفيه</h5>
+                            <p class="text-xs text-gray-500">المسابقات والموسيقى</p>
+                        </div>
+                        <!-- Role 3 -->
+                        <div class="bg-dark-800 p-4 rounded-xl border border-gray-700 text-center hover:bg-dark-700 transition">
+                            <div class="w-12 h-12 bg-gray-700 rounded-full mx-auto mb-3 flex items-center justify-center text-yellow-500">
+                                <i class="fas fa-clipboard-check"></i>
+                            </div>
+                            <h5 class="font-bold text-white mb-1">اللوجستيات</h5>
+                            <p class="text-xs text-gray-500">الدعوات والديكور</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-8 bg-black text-center border-t border-gray-900">
+        <p class="text-gray-500 font-oswald tracking-widest text-sm">
+            MISSION STATUS: <span class="text-green-500">APPROVED</span>
+        </p>
+        <p class="text-dark-700 text-xs mt-2">© The New Management Trio</p>
+    </footer>
+
+    <script>
+        // Simple Intersection Observer for scroll animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        // Optional: Stop observing once active if you don't want it to fade out again
+                        // observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const elements = document.querySelectorAll('.reveal');
+            elements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
+
